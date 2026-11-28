@@ -22,7 +22,7 @@ Aplicação desktop desenvolvida em **Python** utilizando a biblioteca nativa **
    ```bash
    git clone https://github.com/SkDuuuuZ/py-interface.git
    ```
-3. *(Opcional)* Para exibir a ilustração lateral, adicione uma imagem `.png` chamada `pokemon.png` na mesma pasta do arquivo principal.
+3. *(Opcional)* Para exibir a ilustração lateral, adicione uma imagem `.jpg` chamada `charizard.jpg` na mesma pasta do arquivo principal.
 4. Execute o programa:
    ```bash
    python interface.py
@@ -54,7 +54,7 @@ A desktop application built in **Python** using the native **Tkinter** library f
    ```bash
    git clone https://github.com/SkDuuuuZ/py-interface.git
    ```
-3. *(Optional)* To display the side artwork, place a `.png` image named `pokemon.png` in the same folder as the script.
+3. *(Optional)* To display the side artwork, place a `.jpg` image named `charizard.jpg` in the same folder as the script.
 4. Run the application:
    ```bash
    python interface.py
